@@ -18,7 +18,7 @@ h2{font-size:32px;margin-bottom:16px}
 a{color:var(--pink)}
 .band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
 .in{max-width:1180px;margin:auto}
-.hero{min-height:min(92vh,860px);display:flex;align-items:flex-end;background:linear-gradient(#0d0b2b00 12%,#0d0b2bc0 55%,var(--night)),url(img/street.jpg) 50% 20%/cover}
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;background:linear-gradient(#0d0b2b00 12%,#0d0b2bc0 55%,var(--night)),url(img/street.jpg) 50% 20%/cover}
 .hero .in{width:100%}
 h1{font-size:clamp(64px,13vw,132px);text-shadow:0 4px 0 #0d0b2b}
 .hero p{max-width:34em;margin:12px 0 24px}
@@ -26,6 +26,7 @@ h1{font-size:clamp(64px,13vw,132px);text-shadow:0 4px 0 #0d0b2b}
 .get:hover{background:var(--moon)}
 .get:focus-visible,a:focus-visible,.alt:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
 .alt{display:inline-block;border:2px solid var(--pink);font-weight:600;padding:12px 22px;text-decoration:none}
+.fb{position:absolute;top:20px;right:max(5vw,16px);background:#0d0b2bd9}
 .alt:hover{background:var(--pink);color:#1c0a2a}
 .hero .small,.small{font-size:15px;color:#cfc8ea}
 .hero .small{margin:14px 0 0}
@@ -39,7 +40,7 @@ dt{color:var(--moon);font-weight:600}dd{margin:0}
 </style>
 </head>
 <body>
-<header class="band hero"><div class="in">
+<header class="band hero"><a class="alt fb" href="https://docs.google.com/forms/d/e/1FAIpQLSdySVLDKgFfirhma82taXpD-ruVqm3ySeAGAXdjl6s_thZi2g/viewform">Give feedback</a><div class="in">
 <h1>Come Up</h1>
 <p>It's 1 AM, you and Moss are high on the couch, and something is knocking. Grab the sword and fight your way down Front Street to the van.</p>
 <a class="get" href="https://github.com/gurttttttt/Come-Up/releases/latest/download/Come-Up-Game.zip">Download for Windows</a>
