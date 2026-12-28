@@ -24,7 +24,9 @@ h1{font-size:clamp(64px,13vw,132px);text-shadow:0 4px 0 #0d0b2b}
 .hero p{max-width:34em;margin:12px 0 24px}
 .get{display:inline-block;background:var(--pink);color:#1c0a2a;font-weight:600;font-size:20px;padding:16px 28px;text-decoration:none}
 .get:hover{background:var(--moon)}
-.get:focus-visible,a:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
+.get:focus-visible,a:focus-visible,.alt:focus-visible{outline:3px solid var(--moon);outline-offset:3px}
+.alt{display:inline-block;border:2px solid var(--pink);font-weight:600;padding:12px 22px;text-decoration:none}
+.alt:hover{background:var(--pink);color:#1c0a2a}
 .hero .small,.small{font-size:15px;color:#cfc8ea}
 .hero .small{margin:14px 0 0}
 .wall{background:var(--wall)}
@@ -41,7 +43,7 @@ dt{color:var(--moon);font-weight:600}dd{margin:0}
 <h1>Come Up</h1>
 <p>It's 1 AM, you and Moss are high on the couch, and something is knocking. Grab the sword and fight your way down Front Street to the van.</p>
 <a class="get" href="https://github.com/gurttttttt/Come-Up/releases/latest/download/Come-Up-Game.zip">Download for Windows</a>
-<p class="small">Free, 49 MB, 64-bit Windows. Always the newest version. <a href="https://github.com/gurttttttt/Come-Up/releases">Older versions</a></p>
+<p class="small">Free, 49 MB, 64-bit Windows. This is version 3.6.1, and the button always gets the newest one.</p>
 </div></header>
 <main>
 <section class="band wall"><div class="in two">
@@ -50,6 +52,7 @@ dt{color:var(--moon);font-weight:600}dd{margin:0}
 <li>Right-click the zip and choose <b>Extract All</b>. It won't run properly from inside the zip.</li>
 <li>Open the extracted folder and double-click <b>Come Up.exe</b>.</li>
 <li>Windows may say it doesn't recognise the app, because it isn't signed. If you trust whoever sent you here, choose <b>More info</b>, then <b>Run anyway</b>.</li>
+<li>Start a new game and say <b>YES</b> to TUTORIALS? for short tips as you play. MOVES on the title screen explains everything else.</li>
 </ol></div>
 <div><h2>Controls</h2>
 <dl>
@@ -66,8 +69,16 @@ dt{color:var(--moon);font-weight:600}dd{margin:0}
 <figure><img src="img/fight.jpg" width="1280" height="720" alt="First-person view of a night street with zombies walking toward a player holding a sword"><figcaption>Clear the block. Dash, block and wall jump to earn slow-mo strikes.</figcaption></figure>
 <figure><img src="img/pickups.jpg" width="1280" height="720" alt="A giant lit joint and a slice of pizza floating above the street"><figcaption>Joints speed you up. Pizza heals you, and every glory kill drops a slice.</figcaption></figure>
 </div></section>
+<section class="band wall" id="combat-test"><div class="in two">
+<figure><img src="img/combat-test.jpg" width="1280" height="720" alt="First-person view of a plain rooftop course with three zombies, the middle one holding a car door as a shield"><figcaption>The big zombie hides behind a car door. Get behind him or parry.</figcaption></figure>
+<div><h2>Combat test</h2>
+<p><b>This is not the main game.</b> It's a short, separate experiment with a faster way of fighting, on a plain placeholder course.</p>
+<p>One hit kills you, and one cut on the move kills a regular zombie. There are four fights and a time to beat. It's rough, so expect bugs.</p>
+<p><a class="alt" href="https://github.com/gurttttttt/Come-Up/releases/download/combat-test-1/Come-Up-Combat-Test.zip">Download the combat test</a></p>
+<p class="small">49 MB, 64-bit Windows. It starts the same way as the game. Extract it to its own folder.</p></div>
+</div></section>
 </main>
-<footer class="band wall"><div class="in small">
+<footer class="band"><div class="in small">
 <p>Heads up: flashing colours, a wavy screen, blood and drug jokes. Settings has options to tone the flashing and shaking down.</p>
 <p>A free, non-commercial work in progress. Voices made with <a href="https://elevenlabs.io">elevenlabs.io</a>. Built with Unity.</p>
 </div></footer>
